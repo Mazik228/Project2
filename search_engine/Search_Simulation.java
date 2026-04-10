@@ -32,13 +32,12 @@ public class Search_Simulation {
 
             try {
                 long buildStart = System.nanoTime();
-                User_Interface ui = new User_Interface(fileName);
+                UserInterface ui = new UserInterface(fileName);
                 long buildEnd = System.nanoTime();
 
                 System.out.println("Build time: " + ((buildEnd - buildStart) / 1_000_000.0) + " ms");
                 System.out.println();
 
-                Search_Engine engine = ui.getEngine();
 
                 String[] queries = {
                     "love",
@@ -55,7 +54,8 @@ public class Search_Simulation {
 
                 for (String query : queries) {
                     long searchStart = System.nanoTime();
-                    ArrayList<Search_Results> results = engine.searchTop(query, 5);
+                    //Will Davis, updated for better encapsulation (.search() returns engine.searchTop), and to format with my code
+                    ArrayList<Search_Results> results = ui.search(query);
                     long searchEnd = System.nanoTime();
 
                     System.out.println("Query: " + query);
