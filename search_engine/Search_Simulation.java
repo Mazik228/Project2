@@ -28,7 +28,7 @@ public class Search_Simulation {
 //     5. Displays the top 5 search results for each Query
 
     public static void main(String[] args) {
-        String fileName = "C:\\Max_Nikolase\\Java Projects\\cos161_Project2\\song_lyrics.tsv"; 
+        String fileName = "/Users/williamdavis/Downloads/song_lyrics.tsv";
 
             try {
                 long buildStart = System.nanoTime();
@@ -40,16 +40,16 @@ public class Search_Simulation {
 
 
                 String[] queries = {
-                    "love",
-                    "money",
-                    "night",
-                    "heart",
-                    "dream",
-                    "party tonight",
-                    "broken heart",
-                    "summer love",
-                    "lonely road",
-                    "dance"
+                	    "dance",
+                	    "love",
+                	    "going home",
+                	    "feel good",
+                	    "I can't remember",
+                	    "living the good life",
+                	    "looking for you",
+                	    "staring up at the sky",
+                	    "I never knew what love was",
+                	    "wake up in the morning"
                 };
 
                 for (String query : queries) {
